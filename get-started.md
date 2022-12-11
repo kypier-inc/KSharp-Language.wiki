@@ -1,0 +1,21 @@
+# Basic Syntax
+
+To Print text out use
+`printk("hello world !")`
+
+to take input from user use
+`input()` or use `input_int()` for int
+
+for if condition here is an example
+
+`if num == 1 then
+   (print("fine"))`
+
+
+to execute system command type `system("your command here")`
+
+# Mathematical Operations:-
+`+ - * / sin cos tan`
+
+and there is converter from rad to degree and vice versa
+`rad_to_degree("angle here")` or `degree_to_rad("angle here")`
