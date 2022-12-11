@@ -14,6 +14,9 @@ for if condition here is an example
 
 to execute system command type `system("your command here")`
 
+Declaring new variable
+`var variablename = value (integer, double, float, char, string)` Example: `var num = 5` or `var text = "hello"`
+
 # Mathematical Operations:-
 `+ - * / sin cos tan`
 
