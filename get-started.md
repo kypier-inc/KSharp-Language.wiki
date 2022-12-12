@@ -18,7 +18,24 @@ Declaring new variable
 `var variablename = value (integer, double, float, char, string)` Example: `var num = 5` or `var text = "hello"`
 
 # Mathematical Operations:-
-`+ - * / % sin cos tan`
+`+` - Addition
+<br />
+`-` - Subtraction
+<br />
+`*` - Multiplication
+<br />
+`\` - Division
+<br />
+`%` - Mod (Division remainder)
 
+## Math+ (Coming Soon)
+
+`math_cos` - Mathematical Cos.
+<br />
+`math_tan` - Mathematical Tan.
+<br />
+`math_sin` - Mathematical Sin.
+<br />
+<br />
 and there is converter from rad to degree and vice versa
 `rad_to_degree("angle here")` or `degree_to_rad("angle here")`
