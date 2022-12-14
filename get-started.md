@@ -39,6 +39,8 @@ Declaring new variable
 <br />
 and there is converter from rad to degree and vice versa
 `rad_to_degree("angle here")` or `degree_to_rad("angle here")`
+<br />
+example: `degree_to_rad(90)`
 
 Not Enough Info ?
 
