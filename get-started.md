@@ -37,6 +37,13 @@ Declaring new variable
 `math_sin` - Mathematical Sin.
 <br />
 <br />
+`math_cosh` - Mathematical Cosh.
+<br />
+`math_tanh` - Mathematical Tanh.
+<br />
+`math_sinh` - Mathematical Sinh.
+<br />
+<br />
 and there is converter from rad to degree and vice versa
 `rad_to_degree("angle here")` or `degree_to_rad("angle here")`
 <br />
