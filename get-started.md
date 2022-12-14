@@ -39,3 +39,7 @@ Declaring new variable
 <br />
 and there is converter from rad to degree and vice versa
 `rad_to_degree("angle here")` or `degree_to_rad("angle here")`
+
+Not Enough Info ?
+
+View Example Code -- [Here](https://github.com/syllicasoftware/KSharp-Language/blob/main/example.ksf) --
