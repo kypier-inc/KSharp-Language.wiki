@@ -44,11 +44,17 @@ Declaring new variable
 `math_sinh` - Mathematical Sinh.
 <br />
 <br />
+`math_log` - Mathematical logarithmic
+<br />
+<br />
+`math_sqrt` - Square root any number
+<br />
+<br />
 and there is converter from rad to degree and vice versa
 `rad_to_degree("angle here")` or `degree_to_rad("angle here")`
 <br />
 example: `degree_to_rad(90)`
 
-Not Enough Info ?
+## Not Enough Info ?
 
 View Example Code -- [Here](https://github.com/syllicasoftware/KSharp-Language/blob/main/example.ksf) --
