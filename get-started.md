@@ -28,7 +28,7 @@ Declaring new variable
 <br />
 `%` - Mod (Division remainder)
 
-## Math+ (Coming Soon)
+## Math+
 
 `math_cos` - Mathematical Cos.
 <br />
