@@ -27,6 +27,10 @@ Declaring new variable
 `\` - Division
 <br />
 `%` - Mod (Division remainder)
+<br />
+<br />
+`pi` for the pi number
+
 
 ## Math+
 
