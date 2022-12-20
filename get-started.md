@@ -28,6 +28,8 @@ Declaring new variable
 <br />
 `%` - Mod (Division remainder)
 <br />
+`^` for power number
+<br />
 <br />
 `pi` for the pi number
 
