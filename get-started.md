@@ -56,6 +56,18 @@ Declaring new variable
 `math_sqrt` - Square root any number
 <br />
 <br />
+Math Ceil `math_ceil(2.9)` - Ceiling of 2.9 is 3
+<br />
+<br />
+Math Floor `math_floor(2.9)` - Floor of 2.9 is 2
+<br />
+<br />
+Math Abs `math_fabs(-2)`  - Absolute value of -2
+<br />
+<br />
+Math Factorial `math_fact(5)` - Factorial of Number 5!
+<br />
+<br/>
 and there is converter from rad to degree and vice versa
 `rad_to_degree("angle here")` or `degree_to_rad("angle here")`
 <br />
