@@ -1,1 +1,1 @@
-Copyright :copyright: Kyrosoft Software 2022-2023
+Copyright :copyright: Kypier Inc. Software 2022-2023
